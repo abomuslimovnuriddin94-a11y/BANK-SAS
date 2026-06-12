@@ -5,3 +5,4 @@ public class AdminMenu {
         System.out.println("hello");
     }
 }
+
